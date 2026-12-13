@@ -77,3 +77,12 @@ For contributor workflow and test commands, see **[CONTRIBUTING.md](./CONTRIBUTI
 **[GPL-3.0-only](./LICENSE)** with preservation of legal notices and author attribution under GPL-3.0 Section 7(b) in **[NOTICE](./NOTICE)**. Copies and derivative works must keep `LICENSE` and `NOTICE` intact (and preserve the credit to `hayzeedsukacuking` and repository URL in any About/Legal screen they display), and comply with GPL-3.0 Sections 4–6. *(A link back to this repository in your project's README is appreciated as a courtesy, though not a license condition.)*
 
 For an inventory of modules that reimplement TikTok LIVE Studio 1.41.2 protocols and behaviors for local interoperability, see **[docs/PROVENANCE.md](./docs/PROVENANCE.md)**.
+
+## Fork T480 Simple (mochmaulana347)
+
+Default ringan untuk laptop kentang / live game portrait: 720x1280, 30 FPS,
+2500 kbps, Eco Mode ON (preview pause saat live), download gift images OFF,
+renderer Electron dibatasi 2 proses, heap V8 128MB. Fitur inti tetap:
+login QR, scene + Browser Source, chat/gift feed, Go Live.
+Profil lama menimpa default: hapus `.userdata/obs_studio_profile.json`
+sekali agar default ringan berlaku.

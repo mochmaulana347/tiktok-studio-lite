@@ -349,8 +349,8 @@ pub const HEADLESS_ELECTRON_ARGS: &[&str] = &[
     "--disable-features=MediaRouter,OptimizationHints,Translate,BackForwardCache,SpareRendererForSitePerProcess,AudioServiceOutOfProcess",
     "--disk-cache-size=1048576",
     "--media-cache-size=1048576",
-    "--renderer-process-limit=4",
-    "--js-flags=--max-old-space-size=192",
+    "--renderer-process-limit=2",
+    "--js-flags=--max-old-space-size=128",
 ];
 
 pub struct BridgeSpawnConfig {
